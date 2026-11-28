@@ -48,12 +48,21 @@ if os.path.exists(data_salse):
 else :
     print(f"File {data_salse} does not exist.")
 
+# class in python they can help to create objects and methods for the objects to store the data and perform operations on the data
 class character:
-    def __init__(self, name, health, attack):
+    def __init__(self):
+        pass
+    def new(self, name, health, attack_power):
         self.name = name
         self.health = health
-        self.attack = attack
+        self.attack_power = attack_power
 
+new_l = character()
 
-gery = character("Gery", 100, 20)
-gery.attack
+new_l.new("Alice", 100, 20)
+
+low = character()
+low.new("Bob", 80, 15)
+print(low.name, low.health, low.attack_power)
+
+new_l.name
