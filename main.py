@@ -66,3 +66,6 @@ low.new("Bob", 80, 15)
 print(low.name, low.health, low.attack_power)
 
 new_l.name
+# using the pandas library to read the csv file and print the data in the csv file
+read = pd.read_csv(data_salse)
+print(read)
