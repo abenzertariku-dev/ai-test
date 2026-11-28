@@ -1,7 +1,7 @@
 import requests as req
 import pandas as pd
 import matplotlib.pyplot as plt
-
+import os
 def weather_finder(long ,lat):
     urll = f"https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={long}&current_weather=true"
     response = req.get(urll)
@@ -11,6 +11,10 @@ def weather_finder(long ,lat):
 print(weather_finder(77.1025, 28.7041))  # Example coordinates for New Delhi, India
 
 pd_e = pd.DataFrame({
+    "longitude": [77.1025, 2.3522, -0.1276],
+    "latitude": [28.7041, 48.8566, 51.5074]
+})
+mpd_e = pd.DataFrame({
     "longitude": [77.1025, 2.3522, -0.1276],
     "latitude": [28.7041, 48.8566, 51.5074]
 })
@@ -25,5 +29,31 @@ plt.legend(["Coordinates"])
 plt.grid()
 
 os.makedirs("plots", exist_ok=True)
-pd_e.to_csv("plots/coordinates.csv", index=False)
-print("Coordinates saved to plots/coordinates.csv") 
+#to save the cvs file
+mpd_e.to_csv("plots/coordinates.csv", index=False)
+print("Coordinates saved to plots/coordinates.csv")
+
+#save to jason file
+
+pd_e.to_json("plots/coordinates.json", orient="records")
+print("Coordinates saved to plots/coordinates.json")
+
+tv = os.getcwd()
+print(tv)
+
+data_salse ="./plots/salse-analysis/data/salse.csv"
+
+if os.path.exists(data_salse):
+    print(f"File {data_salse} exists.")
+else :
+    print(f"File {data_salse} does not exist.")
+
+class character:
+    def __init__(self, name, health, attack):
+        self.name = name
+        self.health = health
+        self.attack = attack
+
+
+gery = character("Gery", 100, 20)
+gery.attack
