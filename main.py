@@ -2,6 +2,15 @@ import requests as req
 import pandas as pd
 import matplotlib.pyplot as plt
 import os
+from dotenv import load_dotenv
+
+# Load environment variables from .env file
+load_dotenv()
+
+hello = os.getenv("wiw")
+print(hello)
+
+# https requests library to get the data from the api and print the data in the json format
 def weather_finder(long ,lat):
     urll = f"https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={long}&current_weather=true"
     response = req.get(urll)
