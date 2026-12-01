@@ -86,6 +86,7 @@ new_l.name
 read = pd.read_csv(data_salse)
 print(read)
 
+# making a model for the ai
 
 werst=pd.read_csv("./new.csv")
 print(werst)
