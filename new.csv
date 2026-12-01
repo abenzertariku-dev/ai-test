@@ -1,0 +1,8 @@
+order,product,quantity,price,tag
+1,Apple,5,1.00,Fruit
+2,Banana,10,0.50,Fruit
+3,Carrot,7,0.30,Vegetable
+4,Orange,8,0.80,Fruit
+5,Spinach,4,1.20,Vegetable
+6,Tomato,6,0.90,Vegetable
+7,Potato,12,0.40,Vegetable
