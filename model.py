@@ -5,11 +5,12 @@ import matplotlib.pyplot as plt
 # making a model for the ai
 
 werst= pd.read_csv("./new.csv")
-print(werst)
 
-plt.figure(figsize=(10, 6))
-plt.plot(werst['column1'], werst['column2'])
-plt.xlabel('Column 1')
-plt.ylabel('Column 2')
-plt.title('AI Model Visualization')
+
+plt.figure(figsize=( 8 , 6 ))
+plt.plot(werst["quality"], werst["price"], marker="o", linestyle="-", color="r")
+plt.title("Geographical Coordinates from new.csv")      
+plt.xlabel("Quality")
+plt.ylabel("Price")
 plt.show()
+plt.axes("float", "off") 
