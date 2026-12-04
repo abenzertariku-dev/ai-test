@@ -85,8 +85,3 @@ new_l.name
 # using the pandas library to read the csv file and print the data in the csv file
 read = pd.read_csv(data_salse)
 print(read)
-
-# making a model for the ai
-
-werst=pd.read_csv("./new.csv")
-print(werst)
