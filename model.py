@@ -15,3 +15,6 @@ for lable in werst.columns[:-1]:
     
     plt.legend()
     plt.show()
+
+# spliting the data into training and testing sets
+train , valid ,test = np.split(werst.sample(frac=1, random_state=42), [int(.6*len(werst)), int(.8*len(werst))])
