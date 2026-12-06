@@ -1,7 +1,11 @@
+import os
+
 import pandas as pd
 import matplotlib.pyplot as plt
 import numpy as np
+from dotenv import load_dotenv
 
+load_dotenv()
 
 # making a model for the ai
 
@@ -16,6 +20,9 @@ for lable in buyer_data.columns[:-1]:
     
     plt.legend()
     plt.show()
+
+
+api_key = os.getenv("ai_api_key")
 
 # spliting the data into training and testing sets
 train , valid ,test = np.split(buyer_data.sample(frac=1, random_state=42), [int(.6*len(buyer_data)), int(.8*len(buyer_data))])
